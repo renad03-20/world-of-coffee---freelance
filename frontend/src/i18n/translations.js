@@ -123,7 +123,7 @@ export const translations = {
       index: "٠٣",
       title: "المعرض",
       heading: "لحظات من عالمنا",
-      alts: ["فن اللاتيه في كوب أبيض", "باريستا يصب القهوة بعناية", "أجواء المقهى الدافئة", "قهوة مثلجة منعشة", "حبوب قهوة محمصة طازجة"],
+      alts: ["فن اللاتيه في كوب أبيض", "باريستا يصب القهوة بعناية", "داخل مقهى عالم القهوة — منطقة الجلسات", "قهوة مثلجة منعشة", "حبوب قهوة محمصة طازجة"],
     },
     testimonials: {
       index: "٠٤",
@@ -285,7 +285,7 @@ export const translations = {
       index: "03",
       title: "Gallery",
       heading: "Moments from our world",
-      alts: ["Latte art in a white cup", "Barista carefully pouring coffee", "Warm coffee shop atmosphere", "Refreshing iced coffee", "Freshly roasted coffee beans"],
+      alts: ["Latte art in a white cup", "Barista carefully pouring coffee", "Inside World of Coffee — the seating area", "Refreshing iced coffee", "Freshly roasted coffee beans"],
     },
     testimonials: {
       index: "04",

@@ -25,6 +25,7 @@ Build a production-ready, bilingual (Arabic/English) website for "World of Coffe
 ## Implemented
 - 2026-08-05: Full site build — kinetic masked-reveal hero with parallax, editorial marquee, numbered manifesto chapters, bilingual menu (hot/iced, no prices), asymmetric gallery, real Google reviews (2) + 4.3 rating badge, contact section with live map embed, floating WhatsApp button, footer with watermark wordmark. SEO meta + LocalBusiness structured data. Mobile-first responsive, verified at 390px and 1920px, no console errors, no horizontal overflow.
 - 2026-08-05: Real data update — full bilingual menu with SAR prices from owner's menu.json (hot coffee, iced, fresh juices, bakery & desserts, retail bean blends 250g, add-ons note); 3 real verbatim Google reviews per language (from 100-review scrape dataset); "Good to know" amenities chips (Wi-Fi, laptop friendly, drive-through, dine-in, takeaway, delivery, free parking, family friendly) from Google Maps attributes; JSON-LD enriched with cuisines + payments.
+- 2026-08-05: Replaced stock interior photo with owner's real shop photo (optimized 2MB PNG → 233KB JPEG at /public/images/interior.jpg), alt text updated in both languages.
 
 ## Known Placeholders (owner to provide)
 - Email address: `[ADD BUSINESS EMAIL]` in `src/data/business.js` (not displayed on site yet)
