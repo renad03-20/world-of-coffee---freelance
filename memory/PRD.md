@@ -1,0 +1,42 @@
+# PRD — World of Coffee Website
+
+## Original Problem Statement
+Build a production-ready, bilingual (Arabic/English) website for "World of Coffee", a specialty coffee shop in Al Sulaymaniyah, Jeddah. Goals: professional online presence, clear offering, easy contact (call/WhatsApp/visits), trust, mobile-first, SEO-friendly, accessible, no over-engineering. Premium/luxurious dark design direction chosen by owner. Arabic is the default language.
+
+## Architecture
+- Static single-page React app (no backend, no database — per project rules)
+- Tailwind CSS + framer-motion (scroll reveals, kinetic hero) + Lenis (smooth scrolling)
+- Central business config: `frontend/src/data/business.js` (phone, WhatsApp, address, hours, socials, images)
+- Translations: `frontend/src/i18n/translations.js` (ar/en), language context with RTL/LTR switching
+- SEO: meta tags + CafeOrCoffeeShop JSON-LD in `public/index.html`
+
+## User Personas
+- Local Jeddah coffee drinker (Arabic-first, mobile, wants menu + location + WhatsApp)
+- Expats/visitors (English toggle)
+- Business owner (non-technical; edits one config file for contact info)
+
+## Core Requirements (static)
+- Bilingual AR/EN with full RTL support, Arabic default
+- Sections: Hero, marquee, story (manifesto), menu, gallery, testimonials, contact, footer
+- WhatsApp CTA with pre-filled message; call and directions CTAs
+- Real Google Maps data only (rating 4.3, hours 6 AM–12 AM daily, real reviews)
+- No invented facts, no prices (not provided)
+
+## Implemented
+- 2026-08-05: Full site build — kinetic masked-reveal hero with parallax, editorial marquee, numbered manifesto chapters, bilingual menu (hot/iced, no prices), asymmetric gallery, real Google reviews (2) + 4.3 rating badge, contact section with live map embed, floating WhatsApp button, footer with watermark wordmark. SEO meta + LocalBusiness structured data. Mobile-first responsive, verified at 390px and 1920px, no console errors, no horizontal overflow.
+
+## Known Placeholders (owner to provide)
+- Email address: `[ADD BUSINESS EMAIL]` in `src/data/business.js` (not displayed on site yet)
+- Business description/story: currently brand copy, owner can refine
+- Menu items: sample specialty-coffee menu without prices
+- Photos: professional stock coffee photography, replaceable in `src/data/business.js`
+
+## Backlog
+- P0: Replace stock photos with real shop photography; add real email when provided
+- P1: More real Google reviews (owner said they can provide); full menu with prices if desired
+- P2: Instagram feed embed; favicon/logo mark; online ordering or table booking if the business wants it
+
+## Next Tasks
+1. Collect real photos + email + any menu prices from owner
+2. Add more testimonials as provided
+3. Custom favicon
