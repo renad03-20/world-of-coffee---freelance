@@ -1,4 +1,4 @@
-import { Clock, Instagram, MapPin, MessageCircle, Navigation, Phone } from "lucide-react";
+import { Check, Clock, Instagram, MapPin, MessageCircle, Navigation, Phone } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { BUSINESS, waLink } from "@/data/business";
 import SectionHeader from "@/components/SectionHeader";
@@ -87,6 +87,25 @@ const Contact = () => {
                   <Navigation className="w-5 h-5" />
                   {t.contact.ctaDirections}
                 </a>
+              </div>
+            </Reveal>
+
+            <Reveal delay={0.2}>
+              <div className="mt-10">
+                <h3 className="text-xs tracking-[0.25em] uppercase text-cream-mute mb-4">
+                  {t.contact.amenitiesTitle}
+                </h3>
+                <ul data-testid="contact-amenities" className="flex flex-wrap gap-2.5">
+                  {t.contact.amenities.map((a) => (
+                    <li
+                      key={a}
+                      className="inline-flex items-center gap-1.5 text-xs text-cream-dim border border-cream/15 hover:border-gold/40 rounded-full px-3.5 py-1.5 transition-colors duration-300"
+                    >
+                      <Check className="w-3.5 h-3.5 text-gold" />
+                      {a}
+                    </li>
+                  ))}
+                </ul>
               </div>
             </Reveal>
           </div>

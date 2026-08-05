@@ -27,7 +27,7 @@ const Testimonials = () => {
           </div>
         </Reveal>
 
-        <div className="grid md:grid-cols-2 gap-6 md:gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {t.testimonials.items.map((r, i) => (
             <Reveal key={i} delay={i * 0.12}>
               <blockquote
@@ -35,7 +35,7 @@ const Testimonials = () => {
                 className="relative h-full border border-cream/10 hover:border-gold/25 rounded-sm p-8 md:p-10 transition-colors duration-500 bg-espresso-950/50"
               >
                 <Quote className="w-8 h-8 text-gold/40 mb-6" strokeWidth={1.25} />
-                <p className="font-display text-xl md:text-2xl text-cream leading-relaxed mb-6">“{r.text}”</p>
+                <p className="font-display text-lg md:text-xl text-cream leading-relaxed mb-6">“{r.text}”</p>
                 <footer className="flex items-center gap-2 text-sm text-cream-mute">
                   <span className="flex gap-0.5" aria-label={`${r.stars} / 5`}>
                     {[...Array(5)].map((_, s) => (
