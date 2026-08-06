@@ -1,4 +1,4 @@
-import { Coffee, Instagram } from "lucide-react";
+import { Coffee, Facebook, Instagram } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { BUSINESS } from "@/data/business";
 import { scrollToSection } from "@/lib/scroll";
@@ -39,16 +39,28 @@ const Footer = () => {
             ))}
           </nav>
 
-          <a
-            data-testid="footer-instagram"
-            href={BUSINESS.instagram}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Instagram"
-            className="inline-flex items-center justify-center w-11 h-11 rounded-full border border-cream/20 text-cream-dim hover:text-gold hover:border-gold transition-colors duration-300"
-          >
-            <Instagram className="w-5 h-5" strokeWidth={1.5} />
-          </a>
+          <div className="flex items-center gap-3">
+            <a
+              data-testid="footer-instagram"
+              href={BUSINESS.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              className="inline-flex items-center justify-center w-11 h-11 rounded-full border border-cream/20 text-cream-dim hover:text-gold hover:border-gold transition-colors duration-300"
+            >
+              <Instagram className="w-5 h-5" strokeWidth={1.5} />
+            </a>
+            <a
+              data-testid="footer-facebook"
+              href={BUSINESS.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className="inline-flex items-center justify-center w-11 h-11 rounded-full border border-cream/20 text-cream-dim hover:text-gold hover:border-gold transition-colors duration-300"
+            >
+              <Facebook className="w-5 h-5" strokeWidth={1.5} />
+            </a>
+          </div>
         </div>
 
         <p aria-hidden="true" className="font-display text-[16vw] leading-none text-center text-cream/[0.04] select-none whitespace-nowrap">

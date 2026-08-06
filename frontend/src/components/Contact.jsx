@@ -1,4 +1,4 @@
-import { Check, Clock, Instagram, MapPin, MessageCircle, Navigation, Phone } from "lucide-react";
+import { Check, Clock, Facebook, Instagram, MapPin, MessageCircle, Navigation, Phone } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { BUSINESS, waLink } from "@/data/business";
 import SectionHeader from "@/components/SectionHeader";
@@ -13,6 +13,7 @@ const Contact = () => {
     { icon: MessageCircle, label: t.contact.whatsappLabel, value: BUSINESS.phoneDisplay, href: waLink(t.contact.waMessage), testId: "contact-whatsapp" },
     { icon: Clock, label: t.contact.hoursLabel, value: BUSINESS.hours[lang], testId: "contact-hours" },
     { icon: Instagram, label: t.contact.followLabel, value: "@worldofcoffeesa", href: BUSINESS.instagram, testId: "contact-instagram" },
+    { icon: Facebook, label: t.contact.followLabel, value: "worldofcoffeesa", href: BUSINESS.facebook, testId: "contact-facebook" },
   ];
 
   return (

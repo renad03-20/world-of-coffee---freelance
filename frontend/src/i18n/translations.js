@@ -123,7 +123,7 @@ export const translations = {
       index: "٠٣",
       title: "المعرض",
       heading: "لحظات من عالمنا",
-      alts: ["فن اللاتيه في كوب أبيض", "باريستا يصب القهوة بعناية", "داخل مقهى عالم القهوة — منطقة الجلسات", "قهوة مثلجة منعشة", "حبوب قهوة محمصة طازجة"],
+      alts: ["فن اللاتيه في كوب أبيض", "أدوات الإسبريسو والبن الطازج", "داخل مقهى عالم القهوة — منطقة الجلسات", "قهوة مثلجة منعشة", "حبوب قهوة محمصة طازجة"],
     },
     testimonials: {
       index: "٠٤",
@@ -135,6 +135,12 @@ export const translations = {
         { text: "تجربة رائعة جدًا. القهوة كانت ممتازة وطعمها متوازن، واضح اهتمامهم بالجودة. المكان هادئ ومرتب ومناسب للاسترخاء أو الشغل. الخدمة كانت سريعة والتعامل جدًا راقي.", stars: 5 },
         { text: "من أفضل الأماكن لشراء البن. جودة القهوة ممتازة والطعام لذيذ، وتعامل الموظفين راقٍ وبشوش ومتعاون. كلما قدمت القهوة في المنزل يسألني الضيوف عن مصدر البن.", stars: 5 },
         { text: "قهوتهم لذيذه في قلبك واسعارهم حلوه والمكان حلو وهادي الويترز جدا محترمين الله يوفقهم ويبارك لهم", stars: 5 },
+        { text: "التلذذ أثناء احتساء القهوة يعتمد على المكان الذي ترتاح فيه .. عن عالم القهوة اتحدث", stars: 5 },
+        { text: "اكرم الجيلاني هذا الشاب الخلوق الرائع وتعامله مع الزبائن من خلال تقديم ارقى الخدمات علاوة على ان القهوة لديهم مميزة في التحميصة والتوليفة والنكهة .. شكرا لمن يؤدي عمله بإخلاص", stars: 5 },
+        { text: "خدمة عملاء اكثر من رائعة واجهتني مشكلة وبس كلمتهم ما قصروا الله يديهم العافية ، غير انه قهوتهم ومنتجاتهم لا يعلى عليها", stars: 5 },
+        { text: "مكان لطيف وقهوته جيدة وأسعارهم مناسبة يستحق الزيارة", stars: 5 },
+        { text: "تجربه جدًا ممتازه. من خدمه وتميز ف القهوه. انصحكم فيه", stars: 5 },
+        { text: "القهوه كويسه عندهم خصوصاً الميكاتو رهيب جداً الجلسه كويسة", stars: 5 },
       ],
     },
     contact: {
@@ -285,7 +291,7 @@ export const translations = {
       index: "03",
       title: "Gallery",
       heading: "Moments from our world",
-      alts: ["Latte art in a white cup", "Barista carefully pouring coffee", "Inside World of Coffee — the seating area", "Refreshing iced coffee", "Freshly roasted coffee beans"],
+      alts: ["Latte art in a white cup", "Espresso tools and fresh beans", "Inside World of Coffee — the seating area", "Refreshing iced coffee", "Freshly roasted coffee beans"],
     },
     testimonials: {
       index: "04",
@@ -297,6 +303,9 @@ export const translations = {
         { text: "Best tasting coffee in all of Jeddah! Highly recommended to all! 100/100!", stars: 5 },
         { text: "Real coffee makers managed by locals. Coffee there is great. Their own bean mix is to sure try. You sure will come again", stars: 5 },
         { text: "Good coffee and nice environment, but the best part about this coffee shop is the amazing friendly staff. They went beyond the norm to make sure that I had a good a wonderful experience.", stars: 5 },
+        { text: "Excellent Caffe and it is one of the best Caffe places in Jeddah", stars: 5 },
+        { text: "One of the best coffee that I have tasted", stars: 5 },
+        { text: "Coffee come with appropriate temp to drink directly ❤👍", stars: 4 },
       ],
     },
     contact: {

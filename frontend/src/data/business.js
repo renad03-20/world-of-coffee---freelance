@@ -13,6 +13,7 @@ export const BUSINESS = {
   mapsEmbed:
     "https://www.google.com/maps?q=World+of+Coffee,+Al+Sulaymaniyah,+Jeddah&output=embed",
   instagram: "https://www.instagram.com/worldofcoffeesa/",
+  facebook: "https://www.facebook.com/worldofcoffeesa/",
   hours: {
     en: "Daily · 6:00 AM – 12:00 AM",
     ar: "يومياً · 6:00 صباحاً – 12:00 منتصف الليل",
@@ -29,7 +30,7 @@ export const IMAGES = {
     "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?q=80&w=1200&auto=format&fit=crop",
   latte: "https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=1200&auto=format&fit=crop",
   barista:
-    "https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=1200&auto=format&fit=crop",
   interior: "/images/interior.jpg",
   iced: "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?q=80&w=1200&auto=format&fit=crop",
   pour: "https://images.unsplash.com/photo-1498804103079-a6351b050096?q=80&w=1200&auto=format&fit=crop",
